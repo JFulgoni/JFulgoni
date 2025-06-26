@@ -1,5 +1,6 @@
-Hi, I'm John Fulgoni (@JFulgoni). I am a software developer originally from Long Island, NY currently living in the DC Area. 
-I currently work at Mastercard as a Lead Software Engineer working on microservices using Java, SQL and Angular.
+Hi, I'm John Fulgoni (@JFulgoni). I am a software engineer originally from Long Island, NY currently living in the DC Area. 
+I currently work at Mastercard as a Software Engineering Manager working on microservices using Java, SQL and Angular.
+I am also expanding into the web3 space, working on chain with smart contracts and decentralized networks.
 I graduated from Columbia University in 2016 with a Master of Science degree in Computer Science, 
 and graduated Cum Laude from Villanova University in 2014 with a Bachelor of Science in Computer Engineering. 
 
